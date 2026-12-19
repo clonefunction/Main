@@ -4,7 +4,11 @@ end;
 
 
 
-LP_INIT = function(...) return (...); end;
+LP_INIT = function(Func)
+    assert(typeof(Reason) == "function", `invalid argument #1 to 'LP_INIT' (function expected, got {typeof(Reason)})`);
+    Func();
+end;
+
 LP_VMIFY = function(...) return (...); end;
 LP_SECURE_REQUEST = clonefunction(getgenv()["request"]);
 
