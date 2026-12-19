@@ -5,7 +5,7 @@ end;
 
 
 LP_INIT = function(Func)
-    assert(typeof(Reason) == "function", `invalid argument #1 to 'LP_INIT' (function expected, got {typeof(Reason)})`);
+    assert(typeof(Func) == "function", `invalid argument #1 to 'LP_INIT' (function expected, got {typeof(Reason)})`);
     Func();
 end;
 
