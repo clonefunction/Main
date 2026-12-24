@@ -2,8 +2,7 @@ if (LPH_OBFUSCATED) then
     return;
 end;
 
-
-
+lp_key = math["random"](1, 1e9);
 LP_INIT = function(Func)
     assert(typeof(Func) == "function", `invalid argument #1 to 'LP_INIT' (function expected, got {typeof(Func)})`);
     Func();
